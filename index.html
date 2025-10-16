@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de Newsletter - Palo Alto Networks</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            height: calc(100vh - 40px);
+        }
+
+        .panel {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            overflow-y: auto;
+        }
+
+        h1 {
+            color: #000000;
+            margin-bottom: 10px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #666666;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .filters-section {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #ff6600;
+        }
+
+        .filter-group {
+            margin-bottom: 15px;
+        }
+
+        .filter-group:last-child {
+            margin-bottom: 0;
+        }
+
+        .filter-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #000000;
+            font-size: 13px;
+        }
+
+        .filter-input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .filter-input:focus {
+            outline: none;
+            border-color: #ff6600;
+            box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1);
+        }
+
+        .filter-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .filter-tag {
+            padding: 6px 12px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-tag:hover {
+            border-color: #ff6600;
+            background: #fff5f0;
+        }
+
+        .filter-tag.active {
+            background: #ff6600;
+            color: white;
+            border-color: #ff6600;
+        }
+
+        .results-info {
+            padding: 10px 15px;
+            background: #e8f4f8;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            font-size: 13px;
+            color: #0066cc;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+        }
+
+        .article-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .article-card:hover {
+            border-color: #ff6600;
+            box-shadow: 0 4px 12px rgba(255, 102, 0, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .article-card.selected {
+            border-color: #ff6600;
+            background: #fff5f0;
+        }
+
+        .article-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 12px;
+        }
+
+        .article-img {
+            width: 100px;
+            height: 75px;
+            object-fit: cover;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        .article-info {
+            flex: 1;
+        }
+
+        .article-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .article-meta {
+            font-size: 12px;
+            color: #7f8c8d;
+            margin-bottom: 5px;
+        }
+
+        .article-categories {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 8px;
+        }
+
+        .category-tag {
+            background: #e8f4f8;
+            color: #0066cc;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .article-summary {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.5;
+            margin-top: 10px;
+        }
+
+        .newsletter-preview {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .newsletter-header {
+            text-align: center;
+            padding: 40px 30px;
+            background: #000000;
+            color: white;
+            border-radius: 0;
+            margin-bottom: 30px;
+        }
+
+        .newsletter-logo {
+            max-width: 280px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-header h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .newsletter-header p {
+            font-size: 16px;
+            opacity: 0.8;
+            color: #cccccc;
+        }
+
+        .newsletter-article {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .newsletter-article img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-article h3 {
+            color: #000000;
+            margin-bottom: 10px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .newsletter-article .meta {
+            color: #7f8c8d;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-article .summary {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .newsletter-article .read-more {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #ff6600;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .newsletter-article .read-more:hover {
+            background: #cc5200;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #7f8c8d;
+        }
+
+        .empty-state svg {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-export {
+            background: #ff6600;
+            color: white;
+        }
+
+        .btn-export:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+            background: #cc5200;
+        }
+
+        .btn-clear {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .btn-clear:hover {
+            background: #c0392b;
+        }
+
+        .selection-count {
+            background: #ff6600;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .error-message {
+            background: #ffe6e6;
+            color: #c0392b;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #c0392b;
+        }
+
+        @media (max-width: 1200px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Panel de sélection -->
+        <div class="panel">
+            <h1>📧 Générateur de Newsletter</h1>
+            <p class="subtitle">Sélectionnez les articles pour votre newsletter Palo Alto Networks</p>
+
+            <div class="filters-section">
+                <div class="filter-group">
+                    <label for="searchInput">🔍 Rechercher dans les articles</label>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        class="filter-input"
+                        placeholder="Rechercher par titre, auteur ou contenu..."
+                        oninput="applyFilters()">
+                </div>
+                <div class="filter-group">
+                    <label>🏷️ Filtrer par catégorie</label>
+                    <div id="categoryFilters" class="filter-tags"></div>
+                </div>
+            </div>
+
+            <div id="errorContainer"></div>
+            <div id="resultsInfo" class="results-info" style="display: none;"></div>
+            <div id="selectionCount" style="display: none;" class="selection-count"></div>
+            <div id="articlesList"></div>
+        </div>
+
+        <!-- Panel d'aperçu -->
+        <div class="panel">
+            <h1>👁️ Aperçu de la Newsletter</h1>
+            <p class="subtitle">Visualisation en temps réel</p>
+
+            <div class="action-buttons">
+                <button class="btn btn-export" onclick="exportHTML()">💾 Exporter HTML</button>
+                <button class="btn btn-clear" onclick="clearSelection()">🗑️ Tout effacer</button>
+            </div>
+
+            <div id="preview" class="newsletter-preview"></div>
+        </div>
+    </div>
+
+    <script>
+        let articles = [];
+        let filteredArticles = [];
+        let selectedArticles = [];
+        let allCategories = new Set();
+        let selectedCategories = new Set();
+
+        async function loadArticles() {
+            const errorContainer = document.getElementById('errorContainer');
+            errorContainer.innerHTML = '<div class="loading">Chargement des articles...</div>';
+
+            try {
+                const response = await fetch('data.json');
+                if (!response.ok) throw new Error('Erreur de chargement');
+                
+                articles = await response.json();
+                
+                // Extraire toutes les catégories
+                articles.forEach(article => {
+                    article.categories.forEach(cat => allCategories.add(cat));
+                });
+                
+                filteredArticles = [...articles];
+                displayCategoryFilters();
+                applyFilters();
+                errorContainer.innerHTML = '';
+            } catch (error) {
+                errorContainer.innerHTML = `<div class="error-message">❌ Erreur lors du chargement de data.json. Assurez-vous que le fichier existe.</div>`;
+            }
+        }
+
+        function displayCategoryFilters() {
+            const container = document.getElementById('categoryFilters');
+            const sortedCategories = Array.from(allCategories).sort();
+            
+            container.innerHTML = sortedCategories.map(cat => 
+                `<span class="filter-tag" onclick="toggleCategory('${cat}')">${cat}</span>`
+            ).join('');
+        }
+
+        function toggleCategory(category) {
+            if (selectedCategories.has(category)) {
+                selectedCategories.delete(category);
+            } else {
+                selectedCategories.add(category);
+            }
+            
+            // Mettre à jour l'apparence des tags
+            document.querySelectorAll('.filter-tag').forEach(tag => {
+                if (tag.textContent === category) {
+                    tag.classList.toggle('active');
+                }
+            });
+            
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            
+            // Filtrer les articles
+            filteredArticles = articles.filter(article => {
+                // Filtre de recherche
+                const matchesSearch = !searchTerm || 
+                    article.title.toLowerCase().includes(searchTerm) ||
+                    article.summary.toLowerCase().includes(searchTerm) ||
+                    article.author.toLowerCase().includes(searchTerm);
+                
+                // Filtre de catégorie
+                const matchesCategory = selectedCategories.size === 0 ||
+                    article.categories.some(cat => selectedCategories.has(cat));
+                
+                return matchesSearch && matchesCategory;
+            });
+            
+            
+            displayArticles();
+            updateResultsInfo();
+        }
+
+        function updateResultsInfo() {
+            const infoEl = document.getElementById('resultsInfo');
+            if (filteredArticles.length === articles.length) {
+                infoEl.style.display = 'none';
+            } else {
+                infoEl.style.display = 'block';
+                infoEl.textContent = `📊 ${filteredArticles.length} article${filteredArticles.length > 1 ? 's' : ''} trouvé${filteredArticles.length > 1 ? 's' : ''} sur ${articles.length}`;
+            }
+        }
+
+        function displayArticles() {
+            const container = document.getElementById('articlesList');
+            
+            if (filteredArticles.length === 0) {
+                container.innerHTML = '<div class="loading">Aucun article ne correspond à vos critères de recherche</div>';
+                return;
+            }
+
+            container.innerHTML = filteredArticles.map(article => `
+                <div class="article-card ${selectedArticles.find(a => a.id === article.id) ? 'selected' : ''}" 
+                     onclick="toggleArticle('${article.id}')">
+                    <div class="article-header">
+                        ${article.image ? `<img src="${article.image}" alt="${article.title}" class="article-img" onerror="this.style.display='none'">` : ''}
+                        <div class="article-info">
+                            <div class="article-title">${article.title}</div>
+                            <div class="article-meta">
+                                📅 ${article.date} • ✍️ ${article.author}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-categories">
+                        ${article.categories.map(cat => `<span class="category-tag">${cat}</span>`).join('')}
+                    </div>
+                    <div class="article-summary">${article.summary}</div>
+                </div>
+            `).join('');
+
+            updatePreview();
+        }
+
+        function toggleArticle(articleId) {
+            const article = articles.find(a => a.id === articleId);
+            const index = selectedArticles.findIndex(a => a.id === articleId);
+
+            if (index > -1) {
+                selectedArticles.splice(index, 1);
+            } else {
+                selectedArticles.push(article);
+            }
+
+            displayArticles();
+            updateSelectionCount();
+        }
+
+        function updateSelectionCount() {
+            const countEl = document.getElementById('selectionCount');
+            if (selectedArticles.length > 0) {
+                countEl.style.display = 'block';
+                countEl.textContent = `✓ ${selectedArticles.length} article${selectedArticles.length > 1 ? 's' : ''} sélectionné${selectedArticles.length > 1 ? 's' : ''}`;
+            } else {
+                countEl.style.display = 'none';
+            }
+        }
+
+        function updatePreview() {
+            const preview = document.getElementById('preview');
+            
+            if (selectedArticles.length === 0) {
+                preview.innerHTML = `
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <h3>Aucun article sélectionné</h3>
+                        <p>Cliquez sur les articles à gauche pour les ajouter à votre newsletter</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const today = new Date().toLocaleDateString('fr-FR', { 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+
+            preview.innerHTML = `
+                <div class="newsletter-header">
+                    <img src="https://www.paloaltonetworks.com/content/dam/pan/en_US/images/logos/brand/primary-company-logo-color-white/PANW_Parent_Brand_Primary_Logo_RGB_Red_White.png?imbypass=on" alt="Palo Alto Networks" class="newsletter-logo">
+                    <h2>Cybersecurity Newsletter</h2>
+                    <p>${today}</p>
+                </div>
+                ${selectedArticles.map(article => `
+                    <div class="newsletter-article">
+                        ${article.image ? `<img src="${article.image}" alt="${article.title}">` : ''}
+                        <h3>${article.title}</h3>
+                        <div class="meta">📅 ${article.date} • ✍️ ${article.author}</div>
+                        <div class="summary">${article.summary}</div>
+                        <a href="${article.link}" class="read-more" target="_blank">Lire l'article complet →</a>
+                    </div>
+                `).join('')}
+            `;
+        }
+
+        function exportHTML() {
+            if (selectedArticles.length === 0) {
+                alert('⚠️ Veuillez sélectionner au moins un article avant d\'exporter.');
+                return;
+            }
+
+            const today = new Date().toLocaleDateString('fr-FR', { 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
+
+            const html = `<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Palo Alto Networks - ${today}</title>
+    <style>
+        body { font-family: 'Montserrat', Arial, sans-serif; background: #f5f5f5; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; }
+        .header { background: #000000; color: white; padding: 40px 20px; text-align: center; }
+        .header img { max-width: 280px; height: auto; margin-bottom: 20px; }
+        .header h1 { margin: 0 0 10px 0; font-size: 28px; font-weight: 700; color: white; }
+        .header p { margin: 0; font-size: 16px; color: #cccccc; }
+        .article { padding: 30px; border-bottom: 1px solid #eee; }
+        .article img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 8px; margin-bottom: 20px; }
+        .article h2 { color: #000000; margin: 0 0 10px 0; font-weight: 700; }
+        .article .meta { color: #666666; font-size: 14px; margin-bottom: 15px; }
+        .article .summary { color: #555; line-height: 1.6; margin-bottom: 20px; }
+        .article a { display: inline-block; padding: 12px 24px; background: #ff6600; color: white; text-decoration: none; border-radius: 4px; font-weight: 600; transition: all 0.3s; }
+        .article a:hover { background: #cc5200; }
+        .footer { text-align: center; padding: 30px; color: #666666; font-size: 14px; background: #f5f5f5; }
+        .footer-logo { max-width: 200px; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://www.paloaltonetworks.com/content/dam/pan/en_US/images/logos/brand/primary-company-logo-color-white/PANW_Parent_Brand_Primary_Logo_RGB_Red_White.png?imbypass=on" alt="Palo Alto Networks">
+            <h1>Cybersecurity Newsletter</h1>
+            <p>${today}</p>
+        </div>
+        ${selectedArticles.map(article => `
+        <div class="article">
+            ${article.image ? `<img src="${article.image}" alt="${article.title}">` : ''}
+            <h2>${article.title}</h2>
+            <div class="meta">📅 ${article.date} • ✍️ ${article.author}</div>
+            <div class="summary">${article.summary}</div>
+            <a href="${article.link}" target="_blank">Lire l'article complet →</a>
+        </div>
+        `).join('')}
+        <div class="footer">
+            <img src="https://www.paloaltonetworks.com/content/dam/pan/en_US/images/logos/brand/primary-company-logo/PANW_Parent_Brand_Primary_Logo_RGB.png?imbypass=on" alt="Palo Alto Networks" class="footer-logo">
+            <p>© ${new Date().getFullYear()} Palo Alto Networks, Inc. Tous droits réservés.</p>
+            <p style="font-size: 12px; color: #999;">Leader mondial de la cybersécurité</p>
+        </div>
+    </div>
+</body>
+</html>`;
+
+            const blob = new Blob([html], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `newsletter-palo-alto-${new Date().toISOString().split('T')[0]}.html`;
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function clearSelection() {
+            if (selectedArticles.length === 0) return;
+            
+            if (confirm('⚠️ Êtes-vous sûr de vouloir effacer tous les articles sélectionnés ?')) {
+                selectedArticles = [];
+                displayArticles();
+                updateSelectionCount();
+            }
+        }
+
+        // Chargement automatique au démarrage
+        window.addEventListener('load', () => {
+            loadArticles();
+        });
+    </script>
+</body>
+</html>

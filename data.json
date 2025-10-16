@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "346645",
+    "title": "Forrester TEI: Unlock 244% ROI with Cortex XSIAM",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/forrester-tei-unlock-244-roi-with-cortex-xsiam/",
+    "date": "Oct 16, 2025",
+    "author": "Greg Smith",
+    "categories": [
+      "Use-Cases",
+      "AI and Cybersecurity",
+      "Product Features"
+    ],
+    "summary": "AI-driven SecOps platform delivered 244% ROI, cut breach risk 60%, and consolidated tools for significant savings. Learn more about Palo Alto Networks Cortex XSIAM.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/forrester-xsiam.png"
+  },
+  {
+    "id": "346589",
+    "title": "Secure the Edge with Prisma Browser and the Essential Eight",
+    "link": "https://www.paloaltonetworks.com/blog/2025/10/prisma-browser-and-essential-eight/",
+    "date": "Oct 15, 2025",
+    "author": "Tom Scully",
+    "categories": [
+      "Announcement"
+    ],
+    "summary": "Secure organizations' web edge with Prisma Browser for Essential Eight and ISM compliance. Palo Alto Networks fortifies applications against cyber threats.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/GettyImages-599382106-edit-1-scaled.jpg"
+  },
+  {
+    "id": "346529",
+    "title": "SIEM Replacement Made Easy (Yes, Really!)",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/siem-replacement-made-easy-yes-really/",
+    "date": "Oct 15, 2025",
+    "author": "Brendan Powers",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Deploy Cortex XSIAM in 3 months or less with AI-powered migration tools. Replace your  SIEM faster with automated onboarding and ready-to-use analytics.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/Man-Working-2-2.jpg"
+  },
+  {
+    "id": "346423",
+    "title": "Why Total Multicloud Visibility? You Can’t Secure What You Can’t See",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/why-total-multicloud-visibility-you-cant-secure-what-you-cant-see/",
+    "date": "Oct 15, 2025",
+    "author": "Faraz Siddiqui",
+    "categories": [
+      "Cloud Security"
+    ],
+    "summary": "Security blind spots are a key risk. Learn how a unified multicloud security fabric provides complete, real-time asset mapping to secure your entire estate.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/iStock-1149529036-edit_800x600.png"
+  },
+  {
+    "id": "346362",
+    "title": "Breaking Down Security Silos: How XDL Powers Advanced Threat Operations",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/breaking-down-security-silos-how-xdl-powers-advanced-threat-operations/",
+    "date": "Oct 14, 2025",
+    "author": "Brendan Powers",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Learn how Cortex XDL unifies vulnerability management and email security through shared intelligence to stop coordinated attacks at enterprise scale.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/iStock-1125595211-edit-1280x1280-1.jpeg"
+  },
+  {
+    "id": "346293",
+    "title": "How Cortex Defends Against Microsoft SharePoint \"ToolShell\" Exploits",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/how-cortex-defends-against-microsoft-sharepoint-toolshell-exploits/",
+    "date": "Oct 10, 2025",
+    "author": "Yvonne Le",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles"
+    ],
+    "summary": "Cortex defends against the new \"ToolShell\" attack chain, which exploits vulnerabilities to achieve full remote code execution without requiring creden...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/Professional-7.jpg"
+  },
+  {
+    "id": "346210",
+    "title": "Closing the Cloud Security Gap",
+    "link": "https://www.paloaltonetworks.com/blog/2025/10/closing-the-cloud-security-gap/",
+    "date": "Oct 09, 2025",
+    "author": "Margaret Kelley",
+    "categories": [
+      "Reports",
+      "Unit 42",
+      "Cloud Security"
+    ],
+    "summary": "Secure your cloud. Get insights from the 2025 Unit 42 Global Incident Response Report on closing the cloud security gap and protecting your assets.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/GettyImages-497328705-edit-1-3-scaled.jpg"
+  },
+  {
+    "id": "346274",
+    "title": "How Cortex Cloud and Semgrep Are Redefining AI-Driven Application Security",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/application-security-semgrep-partnership/",
+    "date": "Oct 09, 2025",
+    "author": "Cameron Hyde",
+    "categories": [
+      "Partners",
+      "Application Security",
+      "Cloud Security",
+      "AppSec"
+    ],
+    "summary": "Modern AppSec demands context. Cortex Cloud and Semgrep integrate to unify code, runtime, and infrastructure visibility, helping teams prioritize expl...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/word-image-346274-1.png"
+  },
+  {
+    "id": "346019",
+    "title": "Real-World Email Attacks Detected by Cortex Advanced Email Security",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/real-world-email-attacks-detected-by-cortex-advanced-email-security/",
+    "date": "Oct 09, 2025",
+    "author": "Yitzy Tannenbaum",
+    "categories": [
+      "News and Events",
+      "Use-Cases",
+      "Product Features",
+      "Must-Read Articles"
+    ],
+    "summary": "Discover how unified email security stops brand impersonation, credential harvesting, and localized phishing attacks using AI and cross-domain analysi...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/04/iStock-1180225153-edit_800x600.png"
+  },
+  {
+    "id": "345805",
+    "title": "The Case Files of Detective Aems: A Study in Digital Deduction",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/the-case-files-of-detective-aems-a-study-in-digital-deduction/",
+    "date": "Oct 08, 2025",
+    "author": "Michael Heller",
+    "categories": [
+      "Use-Cases",
+      "AI and Cybersecurity",
+      "Must-Read Articles",
+      "Product Features"
+    ],
+    "summary": "Discover how AI-powered email security defeats sophisticated phishing, BEC attacks, and brand impersonation through contextual analysis and unified th...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/AdobeStock_1426820255-scaled.jpeg"
+  },
+  {
+    "id": "345962",
+    "title": "From Silos to Synergy: How Cortex XDL Transforms XDR to Elevate Threat Dete...",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/from-silos-to-synergy-how-cortex-xdl-transforms-xdr-to-elevate-threat-detection/",
+    "date": "Oct 07, 2025",
+    "author": "Alice Nguyen",
+    "categories": [
+      "Product Features",
+      "Use-Cases",
+      "AI and Cybersecurity",
+      "Must-Read Articles",
+      "News and Events"
+    ],
+    "summary": "Learn how Cortex XDL transforms Cortex XDR by breaking down data silos and fusing telemetry from endpoint, networks, cloud, and identity to deliver AI...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/AdobeStock_628395867-scaled.jpeg"
+  },
+  {
+    "id": "346035",
+    "title": "From Ransom to Revenue Loss",
+    "link": "https://www.paloaltonetworks.com/blog/2025/10/from-ransom-to-revenue-loss/",
+    "date": "Oct 07, 2025",
+    "author": "Dan O'Day",
+    "categories": [
+      "Research",
+      "Products and Services",
+      "Malware",
+      "Unit 42",
+      "AI Security"
+    ],
+    "summary": "Discover how ransomware attacks go beyond ransom payments, impacting your company's bottom line through recovery costs, lost revenue and damaged trust.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/GettyImages-631390457-edit-1-scaled.jpg"
+  },
+  {
+    "id": "345763",
+    "title": "Discover the Power of Next-Gen Automation in XSIAM 3.x",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/discover-the-power-of-next-gen-automation-in-xsiam-3-x/",
+    "date": "Oct 06, 2025",
+    "author": "Netta Norman",
+    "categories": [],
+    "summary": "Discover how XSIAM 3.x on Cortex platform simplifies security automation with intuitive playbook building, 1,000+ integrations, and streamlined workflows.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/I-See-10.jpg"
+  },
+  {
+    "id": "345731",
+    "title": "Stopping Cross-Domain Attacks with Cortex XDL + Cortex XSIAM",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/stopping-cross-domain-attacks-with-cortex-xdl-cortex-xsiam/",
+    "date": "Oct 02, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles"
+    ],
+    "summary": "Siloed security tools miss 75% of threats. See how Cortex XDL's unified data foundation enables AI-powered detection against identity-driven attacks.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/10/See-This-3.jpg"
+  },
+  {
+    "id": "345649",
+    "title": "Prisma Browser Innovations: AI-Powered Security for Enterprise Work",
+    "link": "https://www.paloaltonetworks.com/blog/sase/prisma-browser-innovations-ai-powered-security-for-enterprise-work/",
+    "date": "Oct 01, 2025",
+    "author": "Anupam Upadhyaya",
+    "categories": [
+      "Product Features",
+      "AI Security"
+    ],
+    "summary": "Protect your enterprise with AI-powered Prisma Browser to stop web threats, enforce password policies & secure all apps beyond SSO.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-945337410-800x600-1.png"
+  },
+  {
+    "id": "345571",
+    "title": "Red Teaming Your AI Before Attackers Do",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/red-teaming-your-ai-before-attackers-do/",
+    "date": "Oct 01, 2025",
+    "author": "Sailesh Mishra",
+    "categories": [
+      "AI Security"
+    ],
+    "summary": "Learn why traditional security fails against unique AI threats like prompt injection, and how continuous AI red teaming is vital for secure deployment.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1145731547-800x600-1.png"
+  },
+  {
+    "id": "345697",
+    "title": "The Case for Multidomain Visibility",
+    "link": "https://www.paloaltonetworks.com/blog/2025/10/case-for-multidomain-visibility/",
+    "date": "Oct 01, 2025",
+    "author": "Unit 42",
+    "categories": [
+      "Reports",
+      "Data Security",
+      "Incident Response",
+      "AI and Cybersecurity",
+      "Unit 42",
+      "Cybersecurity",
+      "AI Security"
+    ],
+    "summary": "Get key insights from the 2025 Unit 42 Global Incident Response Report. Defend against complex, multidomain cyberattacks with unified visibility, AI-powered detection and identity ...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_645923878-scaled.jpeg"
+  },
+  {
+    "id": "345544",
+    "title": "The Modern Firewall for the Enterprise of Connected Devices",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/the-modern-firewall-for-the-enterprise-of-connected-devices/",
+    "date": "Sep 30, 2025",
+    "author": "Qiang Huang",
+    "categories": [
+      "Products and Services",
+      "IoT Security"
+    ],
+    "summary": "The Palo Alto Networks hybrid mesh firewall delivers unified security, visibility & control for users, workloads & connected devices enterprise-wide.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1316767335-800x600-1.png"
+  },
+  {
+    "id": "345627",
+    "title": "Defending against Phantom Taurus with Cortex",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/the-rise-of-phantom-taurus-unmasking-a-stealthy-new-threat-to-global-security-with-cortex/",
+    "date": "Sep 30, 2025",
+    "author": "Yvonne Le",
+    "categories": [
+      "Must-Read Articles"
+    ],
+    "summary": "New APT threat actor, Phantom Taurus, is targeting global organizations. Learn more about how Cortex defends, prevents and responds to malware suite, NET-STAR.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/Man-using-Computer-1.jpg"
+  },
+  {
+    "id": "345458",
+    "title": "From Chaos to Command: An Organization's Journey to Master Multicloud",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/from-chaos-to-command-an-organizations-journey-to-master-multicloud/",
+    "date": "Sep 29, 2025",
+    "author": "Josh Pederson",
+    "categories": [
+      "Products and Services"
+    ],
+    "summary": "How organizations can master multicloud security by moving from chaos to command with a unified framework to discover, deploy, protect, and operationalize.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1281126248-800x600-1.png"
+  },
+  {
+    "id": "345272",
+    "title": "Agentic AI and the Looming Board-Level Security Crisis",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/agentic-ai-looming-security-crisis/",
+    "date": "Sep 29, 2025",
+    "author": "Haider Pasha",
+    "categories": [
+      "Points of View",
+      "AI Governance",
+      "AI Security"
+    ],
+    "summary": "Prevent an Agentic AI security crisis. Learn why governance, clear outcomes and strong guardrails are essential for AI project success.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_612533837-2-scaled.jpeg"
+  },
+  {
+    "id": "345504",
+    "title": "Beyond Shift Left: Why Application Security Needs Smart Context",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/aspm-contextual-risk-prevention/",
+    "date": "Sep 26, 2025",
+    "author": "Ory Segal",
+    "categories": [
+      "Application Security",
+      "Cloud Security",
+      "ASPM"
+    ],
+    "summary": "Application security posture management (ASPM) turns scans into context, prioritizes risk, and embeds guidance in developer workflows to prevent produ...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/Thinking-2.jpg"
+  },
+  {
+    "id": "345287",
+    "title": "Cloud NGFW for Azure by Palo Alto Networks | Scalable FWaaS Security",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/cloud-ngfw-for-azure-by-palo-alto-networks-scalable-fwaas-security/",
+    "date": "Sep 25, 2025",
+    "author": "Charles Moore",
+    "categories": [
+      "Cloud NGFW",
+      "Cloud Workload Protection"
+    ],
+    "summary": "Get scalable, fully managed security for Azure. New auto scaling and AppInsights integration lets you balance speed, scale, and security.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1414436611-800x600-1.png"
+  },
+  {
+    "id": "345454",
+    "title": "The Expanding API Attack Surface",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/api-security-visibility-prioritization-protection/",
+    "date": "Sep 24, 2025",
+    "author": "Andrea Halsted",
+    "categories": [
+      "Web Application & API Security",
+      "Cloud Runtime Security",
+      "CWPP",
+      "Cloud Workload Protection",
+      "API Security"
+    ],
+    "summary": "API security for cloud-native teams: discover every API, prioritize risk with context, and enable real-time protection without slowing developers.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1194430840-800x600-1.png"
+  },
+  {
+    "id": "345382",
+    "title": "The Ransomware Speed Crisis",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/ransomware-speed-crisis/",
+    "date": "Sep 24, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "AI and Cybersecurity",
+      "AI Security",
+      "Must-Read Articles"
+    ],
+    "summary": "There is a ransomware speed crisis. Attacks have accelerated 100x faster since 2021. Discover why traditional security fails and build AI-powered defenses.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/iStock-1139080299-edit-1280x1280-1.jpeg"
+  },
+  {
+    "id": "345273",
+    "title": "When Hidden Flaws Surface: Securing AI at Runtime",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/when-hidden-flaws-surface-securing-ai-at-runtime/",
+    "date": "Sep 23, 2025",
+    "author": "Meghna Muralinath",
+    "categories": [
+      "AI Security"
+    ],
+    "summary": "Is your AI chatbot secure? With every prompt, new attack vectors emerge. Learn how runtime security protects your AI from evolving threats in real time.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/PAIRS-IndividualWebinarPromotion-blog-3_800x600.jpg"
+  },
+  {
+    "id": "345288",
+    "title": "Cortex XDR is the Only Endpoint Security Market Leader to Achieve 99% in Bo...",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/cortex-xdr-is-the-only-endpoint-security-market-leader-to-achieve-99-in-both-threat-prevention-and-response-in-avc-epr/",
+    "date": "Sep 23, 2025",
+    "author": "Emran Mazumder",
+    "categories": [
+      "News and Events",
+      "AI and Cybersecurity",
+      "Must-Read Articles"
+    ],
+    "summary": "Palo Alto Networks Cortex XDR achieves 99% in both threat prevention & response in AV-Comparatives 2025 EPR test - the only endpoint security market l...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1341696795-edit.jpg"
+  },
+  {
+    "id": "345192",
+    "title": "Enterprise & Branch Security with Palo Alto Networks New NGFWs",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/enterprise-branch-security-with-palo-alto-networks-new-ngfws/",
+    "date": "Sep 22, 2025",
+    "author": "Nitish Tiwari",
+    "categories": [
+      "Next-Generation Firewalls",
+      "Announcement",
+      "Products and Services"
+    ],
+    "summary": "Get the latest details on the 14 new NGFWs Palo Alto Networks released to secure data centers, enterprise branches and remote locations.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/iStock-1148195855-800x600-1.png"
+  },
+  {
+    "id": "343849",
+    "title": "Raising the Bar for Incident Response",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/raising-bar-incident-response/",
+    "date": "Sep 18, 2025",
+    "author": "Jack Hughes",
+    "categories": [
+      "Unit 42",
+      "Announcement"
+    ],
+    "summary": "Unit 42 is now NCSC Enhanced Level CIR assured, proving our commitment to exceed the highest global standards for incident response and trust.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_626658662-edit-4-scaled.jpg"
+  },
+  {
+    "id": "344966",
+    "title": "Why Securing Web Sessions is the Missing Link in Zero Trust",
+    "link": "https://www.paloaltonetworks.com/blog/sase/why-securing-web-sessions-is-the-missing-link-in-zero-trust/",
+    "date": "Sep 17, 2025",
+    "author": "Elad Gavra",
+    "categories": [
+      "Product Features",
+      "Uncategorized"
+    ],
+    "summary": "Identity has become the new battleground. In a world where work happens everywhere and applications live in the cloud, passwords, passwordless authent...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1194430840-800x600-1.png"
+  },
+  {
+    "id": "344700",
+    "title": "SCCM: Enterprise Backbone or Attack Vector? Part 2",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/sccm-enterprise-backbone-or-attack-vector-part-2/",
+    "date": "Sep 17, 2025",
+    "author": "Lee Azrati Edri",
+    "categories": [
+      "Use-Cases",
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Learn how attackers exploit Microsoft SCCM infrastructure through LDAP, WMI enumeration & detection strategies to secure enterprise environments.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/Thinking-2.jpg"
+  },
+  {
+    "id": "344500",
+    "title": "Protecting the Utility Grid’s Digital Ecosystem, from Core to Edge to AI",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/protecting-the-utility-grid-digital-ecosystem-from-core-to-edge-to-ai/",
+    "date": "Sep 17, 2025",
+    "author": "Meir Cohen",
+    "categories": [
+      "5G Security",
+      "IoT Security",
+      "Firewall"
+    ],
+    "summary": "Securing private 4G & 5G networks helps utilities enable critical service continuity & maintain community safety and trust.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1044087870-80x600-1.png"
+  },
+  {
+    "id": "345069",
+    "title": "How Auto-Remediation Shifts the Odds in Cloud Security",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/auto-remediation-cnapp/",
+    "date": "Sep 17, 2025",
+    "author": "Cody Queen",
+    "categories": [
+      "Cloud-Native Application Protection Platform",
+      "CNAPP",
+      "Cloud Security"
+    ],
+    "summary": "CNAPP autoremediation streamlines cloud security by cutting alert noise, enforcing guardrails, and driving faster, safer outcomes for teams.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2024/06/NetSec-Adhoc-Updated-Blog-Image-Resize-543362794.png"
+  },
+  {
+    "id": "345109",
+    "title": "Securing the Future of AI",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/securing-the-future-of-ai/",
+    "date": "Sep 17, 2025",
+    "author": "Michael Khoury",
+    "categories": [
+      "Event",
+      "Products and Services",
+      "Announcement",
+      "Partners",
+      "AI Security"
+    ],
+    "summary": "Discover how Palo Alto Networks Prisma AIRS provides end-to-end AI security, protecting models, agents, apps and data across the entire AI lifecycle.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_494097467-edit-5-scaled.jpg"
+  },
+  {
+    "id": "344952",
+    "title": "Securing the Future by Protecting Sensitive Data in AI Systems",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/securing-the-future-by-protecting-sensitive-data-in-ai-systems/",
+    "date": "Sep 16, 2025",
+    "author": "Christopher Martin",
+    "categories": [
+      "AI Security"
+    ],
+    "summary": "It’s a fact: ​​AI can unintentionally expose sensitive data. From customer engagement to back-office automation, intelligent systems are being deployed at such a rate that it’s not...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/PAIRS-IndividualWebinarPromotion-blog-2_800x600-1.jpg"
+  },
+  {
+    "id": "344501",
+    "title": "SCCM: Enterprise Backbone or Attack Vector?",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/sccm-enterprise-backbone-or-attack-vector/",
+    "date": "Sep 16, 2025",
+    "author": "Lee Azrati Edri",
+    "categories": [
+      "Use-Cases",
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Learn how attackers exploit Microsoft SCCM infrastructure through LDAP, WMI enumeration & detection strategies to secure enterprise environments.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/Professional-6.jpg"
+  },
+  {
+    "id": "344671",
+    "title": "Palo Alto Networks and MITRE ATT&CK® Evaluations: Enterprise 2025",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/palo-alto-networks-and-mitre-attck-evaluations-enterprise-2025/",
+    "date": "Sep 12, 2025",
+    "author": "Palo Alto Networks",
+    "categories": [
+      "News and Events",
+      "Uncategorized"
+    ],
+    "summary": "To further accelerate innovation for our customers, Palo Alto Networks will not participate in the 2025 MITRE ATT&CK® Evaluations after two years of leading results.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/Right-Here-2.jpg"
+  },
+  {
+    "id": "344359",
+    "title": "Beyond the Guardrail Trap: Securing Your AI Transformation",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/beyond-the-guardrail-trap-securing-your-ai-transformation/",
+    "date": "Sep 11, 2025",
+    "author": "Chris King",
+    "categories": [
+      "AI Security"
+    ],
+    "summary": "Watch the first episode of our webinar series and find out how to avoid the guardrail trap when securing AI workloads.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/PAIRS-IndividualWebinarPromotion-blog-1_800x600.jpg"
+  },
+  {
+    "id": "344329",
+    "title": "Prisma SASE a Leader in Forrester Wave: Secure Access Service Edge",
+    "link": "https://www.paloaltonetworks.com/blog/sase/prisma-sase-a-leader-in-forrester-wave-secure-access-service-edge/",
+    "date": "Sep 11, 2025",
+    "author": "Milind Mohile",
+    "categories": [
+      "Announcement"
+    ],
+    "summary": "Forrester has named Palo Alto Networks a Leader in its newly released report, The Forrester Wave™: Secure Access Service Edge Solutions, Q3 2025.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/iStock-485494505-800x600-1.png"
+  },
+  {
+    "id": "344360",
+    "title": "Breakdown: Widespread npm Supply Chain Attack Puts Billions of Weekly Downl...",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/npm-supply-chain-attack/",
+    "date": "Sep 10, 2025",
+    "author": "Asaf Henig",
+    "categories": [
+      "Cloud Security",
+      "ASPM",
+      "AppSec"
+    ],
+    "summary": "npm supply chain attack exposed billions of downloads to risk. Learn how malicious packages spread and how to prevent threats with Cortex Cloud.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-1079012962_800x600.png"
+  },
+  {
+    "id": "344240",
+    "title": "Security Operations Under Fire Inside Black Hat's NOC",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/security-operations-inside-black-hats-noc/",
+    "date": "Sep 09, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "Events",
+      "Security Platform"
+    ],
+    "summary": "Palo Alto Networks secures Black Hat's NOC, managing billions of threat events with AI-driven automation, multivendor integration and rapid crisis response.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/cortex_beyond-the-code_ep-7_blog-image_400x300-2.jpg"
+  },
+  {
+    "id": "344226",
+    "title": "Accelerate Secure Development by Automating Delivery of a Compliant Cloud I...",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/secure-cloud-infrastructure-terraform-integration/",
+    "date": "Sep 09, 2025",
+    "author": "Cameron Hyde",
+    "categories": [
+      "Partners",
+      "Cloud Security",
+      "AppSec"
+    ],
+    "summary": "Cortex Cloud and HashiCorp Terraform integration secures cloud infrastructure by default, enabling fast, compliant provisioning and reduced risk.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/02/iStock-1249211557-edit-1280x1280-1-472x300-1.jpeg"
+  },
+  {
+    "id": "344155",
+    "title": "Announcing Device Security: Supercharging Proactive Device Protection",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/announcing-device-security-supercharging-proactive-device-protection/",
+    "date": "Sep 09, 2025",
+    "author": "Qiang Huang",
+    "categories": [
+      "IoT",
+      "Announcement",
+      "Products and Services",
+      "IoT Security"
+    ],
+    "summary": "Unified device protection across managed, unmanaged and IoT/OT assets in one AI-first platform enables customer control of the entire device ecosystem...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/iStock-1047970286-800x600-1.png"
+  },
+  {
+    "id": "344041",
+    "title": "Automated Multicloud Security Now Available for Software Firewalls",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/automated-multicloud-security-now-available-for-software-firewalls/",
+    "date": "Sep 08, 2025",
+    "author": "Josh Pederson",
+    "categories": [
+      "Products and Services"
+    ],
+    "summary": "Get advanced software firewall capabilities with the industry’s first multicloud security fabric that unifies protection for all types of workloads.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_287203311_800x600.png"
+  },
+  {
+    "id": "343901",
+    "title": "Prisma SASE 4.0: Powering the AI-Ready Enterprise",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/prisma-sase-4-0-powering-ai-ready-enterprise/",
+    "date": "Sep 04, 2025",
+    "author": "Anupam Upadhyaya",
+    "categories": [
+      "Products and Services",
+      "News & Events",
+      "Announcement",
+      "Product Features"
+    ],
+    "summary": "Prisma SASE 4.0 powers the AI-ready enterprise with AI-powered threat protection, frictionless data security and unified, intelligent operations.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-589090447-edit-1-scaled.jpg"
+  },
+  {
+    "id": "343940",
+    "title": "The End of Data Leaks: Modern Data Security Begins in the Browser",
+    "link": "https://www.paloaltonetworks.com/blog/sase/the-end-of-data-leaks-modern-data-security-begins-in-the-browser/",
+    "date": "Sep 03, 2025",
+    "author": "Shlomi Zrahia",
+    "categories": [
+      "Use-Cases",
+      "Data Security",
+      "Product Features"
+    ],
+    "summary": "See how Prisma Access Browser provides a proactive, intelligent and user-centric approach that ensures sensitive data is protected in the browser.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/GettyImages-1028091640_800x600.png"
+  },
+  {
+    "id": "343926",
+    "title": "Beginner's Guide to AI Security with eBPF",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/beginners-guide-to-ai-security-with-ebpf/",
+    "date": "Sep 03, 2025",
+    "author": "Jane Leung",
+    "categories": [
+      "AI Security"
+    ],
+    "summary": "Discover the fundamentals of eBPF and how it augments runtime security solutions to move security and observability to the kernel level.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/09/AdobeStock_612500470_800x600.png"
+  },
+  {
+    "id": "343906",
+    "title": "Salesforce-Connected Third-Party Drift Application Incident Response",
+    "link": "https://www.paloaltonetworks.com/blog/2025/09/salesforce-third-party-application-incident-response/",
+    "date": "Sep 02, 2025",
+    "author": "Marc Benoit",
+    "categories": [
+      "Unit 42",
+      "CIO/CISO",
+      "Incident Response"
+    ],
+    "summary": "Companies were impacted by a Salesloft Drift data breach. Our investigation reveals exfiltrated data includes business contact and sales account info....",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-642294667-edit-1-scaled.jpg"
+  },
+  {
+    "id": "343880",
+    "title": "Securing the AI Before Times",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/securing-ai-before-times/",
+    "date": "Aug 28, 2025",
+    "author": "Wendi Whitmore",
+    "categories": [
+      "Predictions",
+      "Points of View",
+      "CSO Perspective",
+      "Unit 42",
+      "AI Security"
+    ],
+    "summary": "The cybersecurity landscape is being reshaped by AI, requiring a fundamental rethinking of our approach to cyber resilience and a new security framework.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/AdobeStock_321371261-edit-Op2-6-scaled.jpg"
+  },
+  {
+    "id": "343763",
+    "title": "Deliver a Best-of-Breed Application Experience with Prisma SD-WAN",
+    "link": "https://www.paloaltonetworks.com/blog/sase/deliver-a-best-of-breed-application-experience-with-prisma-sd-wan/",
+    "date": "Aug 28, 2025",
+    "author": "Meena Sehar",
+    "categories": [
+      "Products and Services",
+      "SD-WAN"
+    ],
+    "summary": "Prisma SD-WAN provides the automation, intelligence, and deep insight needed to deliver secure and reliable application experiences.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-878980350-800x600-1.png"
+  },
+  {
+    "id": "343590",
+    "title": "A Leader in the First Gartner Magic Quadrant for Hybrid Mesh Firewall",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/hybrid-mesh-firewall-magic-quadrant/",
+    "date": "Aug 27, 2025",
+    "author": "Rich Campagna",
+    "categories": [
+      "Strata Network Security Platform",
+      "AI Security"
+    ],
+    "summary": "Palo Alto Networks named a Leader in the 2025 Gartner® Magic Quadrant™ for Hybrid Mesh Firewall in its inaugural report",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-635978184-edit-scaled.jpg"
+  },
+  {
+    "id": "343642",
+    "title": "Raising the Bar for Endpoint Security: Prisma Access Browser & IGEL",
+    "link": "https://www.paloaltonetworks.com/blog/sase/raising-the-bar-for-endpoint-security-prisma-access-browser-igel/",
+    "date": "Aug 27, 2025",
+    "author": "Elad Gavra",
+    "categories": [
+      "Partner Integrations",
+      "Partners"
+    ],
+    "summary": "Prisma Access & IGEL address the modern challenges of a browser-first workspace with a unified solution that secures work from endpoint to cloud.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-1214060652-800x600-1.png"
+  },
+  {
+    "id": "343803",
+    "title": "Taking Cloud Security from Visibility to Prevention with eBPF",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/ebpf-cloud-security-real-time-protection/",
+    "date": "Aug 27, 2025",
+    "author": "Mohit Bhasin",
+    "categories": [
+      "Cloud Runtime Security",
+      "CNAPP",
+      "Cloud Workload Protection",
+      "Cloud Detection and Response",
+      "Cloud Security"
+    ],
+    "summary": "eBPF delivers real-time cloud security with deep visibility, stability, and speed—enabling Cortex to protect workloads w...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2023/10/iStock-990606580-edit.jpg"
+  },
+  {
+    "id": "343353",
+    "title": "Palo Alto Networks Named a Leader in WW Incident Response Services",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/idc-unit-42-ir/",
+    "date": "Aug 25, 2025",
+    "author": "Sam Rubin",
+    "categories": [
+      "Reports",
+      "Unit 42",
+      "Announcement"
+    ],
+    "summary": "Palo Alto Networks is positioned as a Leader in the IDC MarketScape: Worldwide Incident Response 2025 Vendor Assessment.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-494323773-edit-scaled.jpg"
+  },
+  {
+    "id": "343575",
+    "title": "What Is a Hybrid Mesh Firewall and Why It Matters",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/hybrid-mesh-firewall-and-why-it-matters/",
+    "date": "Aug 25, 2025",
+    "author": "Neha Kumar",
+    "categories": [
+      "Announcement",
+      "Products and Services",
+      "Strata Network Security Platform",
+      "Cloud NGFW",
+      "Cloud Security"
+    ],
+    "summary": "Palo Alto Networks Strata Network Security Platform delivers AI-powered, unified hybrid mesh firewall protection with consistent enforcement everywher...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-524759829-edit-4-scaled.jpg"
+  },
+  {
+    "id": "343455",
+    "title": "The Challenge of Cybersecurity Frenemies and Collaboration",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/cybersecurity-frenemies-collaboration/",
+    "date": "Aug 20, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "Predictions",
+      "Points of View"
+    ],
+    "summary": "Michael Sikorski discusses how cybersecurity relies on \"frenemies\" building cultural bridges to collaborate against shared threats, as attackers already do.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/cortex_beyond-the-code_ep-6_blog-image_400x300.jpg"
+  },
+  {
+    "id": "343425",
+    "title": "Value Exchange in Cybersecurity",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/value-exchange-in-cybersecurity/",
+    "date": "Aug 19, 2025",
+    "author": "Michael Khoury",
+    "categories": [
+      "Partners",
+      "Customer Spotlight",
+      "Company & Culture"
+    ],
+    "summary": "Working with our partners, we're on a shared mission to deliver better security outcomes. Consider the strength of a vendor's partnerships.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-512893186-edit-scaled.jpg"
+  },
+  {
+    "id": "343383",
+    "title": "Why Self-Managed AI Models Are Blind Spots and What to Do About It",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/self-managed-ai-security-risks/",
+    "date": "Aug 18, 2025",
+    "author": "Roni Yaari",
+    "categories": [
+      "Cloud Security",
+      "AI Security",
+      "AI Security Posture Management"
+    ],
+    "summary": "Understand the real AI security risks of running self-managed models, from hidden deployments to supply chain threats, and how to effectively monitor ...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2024/05/word-image-321744-1_800x600.png"
+  },
+  {
+    "id": "343282",
+    "title": "Microsoft Entra Permissions Management to Retire: Why the Time for a Vendor...",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/ciem-essential-mepm-retired/",
+    "date": "Aug 15, 2025",
+    "author": "David Trigano",
+    "categories": [
+      "Identity Security",
+      "Cloud Infrastructure Entitlement Management",
+      "Cloud Security"
+    ],
+    "summary": "Microsoft Entra Permissions Management retirement leaves multicloud identities exposed. Discover why a vendor-neutral CIEM is essential and how Cortex...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/iStock-1171686909-edit-scaled.jpg"
+  },
+  {
+    "id": "343324",
+    "title": "Beyond Integration Theater: Why Counting Connections Misses the Point in Cl...",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/platform-thirdparty-integration/",
+    "date": "Aug 14, 2025",
+    "author": "Scott Simkin",
+    "categories": [
+      "Cloud-Native Application Protection Platform",
+      "Cloud Security"
+    ],
+    "summary": "Integrations: Go beyond the count. Our platform unifies data from all your sources with AI-driven analysis and automation to deliver measurable securi...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/iStock-176991103-edit-scaled.jpg"
+  },
+  {
+    "id": "343145",
+    "title": "Palo Alto Networks Leads the Way with Quantum and Multicloud Security",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/paves-way-for-quantum-ready-security/",
+    "date": "Aug 14, 2025",
+    "author": "Anand Oswal",
+    "categories": [
+      "Hybrid Cloud Data Center",
+      "Announcement",
+      "Products and Services",
+      "Next-Generation Firewalls",
+      "Zero Trust Security",
+      "IoT Security",
+      "Strata Network Security Platform",
+      "Network Perimeter",
+      "AI Security"
+    ],
+    "summary": "PAN-OS® 12.1 Orion makes netw...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/PAN-OS-12.1-Orion-Product-Launch_Blog-Thumbnail-512x384-1.jpg"
+  },
+  {
+    "id": "343235",
+    "title": "Securing the Quantum Age",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/securing-the-quantum-age/",
+    "date": "Aug 14, 2025",
+    "author": "Richu Channakeshava",
+    "categories": [
+      "Points of View",
+      "Announcement",
+      "Public Sector"
+    ],
+    "summary": "At Palo Alto Networks, we deliver advanced, integrated solutions for true quantum readiness with essential visibility, agility and remediation capabilities.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-184911384-edit-2-scaled.jpg"
+  },
+  {
+    "id": "343163",
+    "title": "Why Your AI Agent Needs a Performance Review",
+    "link": "https://www.paloaltonetworks.com/blog/sase/why-your-ai-agent-needs-a-performance-review/",
+    "date": "Aug 13, 2025",
+    "author": "Charles Choe",
+    "categories": [
+      "Use-Cases",
+      "AI Security"
+    ],
+    "summary": "CxOs need to unlock the true potential of AI without the fear of a friendly AI agent accidentally bringing down the house.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/AI-Agent-Image_800x600.png"
+  },
+  {
+    "id": "343117",
+    "title": "Eliminate Blind Spots in Encrypted Traffic to Outsmart Hidden Threats",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/eliminate-blind-spots-in-encrypted-traffic-to-outsmart-hidden-threats/",
+    "date": "Aug 12, 2025",
+    "author": "Srinivas Avasarala",
+    "categories": [
+      "Precision AI",
+      "Products and Services"
+    ],
+    "summary": "Palo Alto Networks announces new Encrypted Sliver Command and Control (C2) Detection available in Advanced Threat Protection.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-1079012962_800x600.png"
+  },
+  {
+    "id": "342979",
+    "title": "Why Integrated File Integrity Monitoring Matters for Elevating Your Securit...",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/why-integrated-file-integrity-monitoring-matters-for-elevating-your-security/",
+    "date": "Aug 12, 2025",
+    "author": "Yitzy Tannenbaum",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles"
+    ],
+    "summary": "Strengthen security & compliance with integrated File Integrity Monitoring (FIM). Learn how Cortex FIM provides real-time detection of unauthorized ch...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/05/iStock-1165211595-edit.jpg-Original-File.png"
+  },
+  {
+    "id": "343060",
+    "title": "Use Microsoft Sensitivity Labels in Your Multicloud Security Strategy with ...",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/mpip-sensitivity-labels-dspm/",
+    "date": "Aug 12, 2025",
+    "author": "Benny Rofman",
+    "categories": [
+      "Data Security Posture Management",
+      "Cloud Security"
+    ],
+    "summary": "See Microsoft Purview Information Protection (MPIP) sensitivity labels for files across your cloud environment. Identify gaps and manage risk with Cor...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2023/12/cq5dam.web_.1280.1280-17.jpeg"
+  },
+  {
+    "id": "343115",
+    "title": "Forging a Secure Digital Future",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/forging-secure-digital-future/",
+    "date": "Aug 12, 2025",
+    "author": "Justin Lee",
+    "categories": [
+      "Government",
+      "Cloud Security",
+      "Announcement"
+    ],
+    "summary": "The South Africa cloud location signifies the Palo Alto Networks commitment to the region's digital transformation journey and its cybersecurity resilience.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/GettyImages-467181243-edit-1-scaled.jpg"
+  },
+  {
+    "id": "343087",
+    "title": "Don’t Let Inactive AI Models Linger: Reduce Risk and Cost with Cortex Cloud",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/cloud-security-inactive-ai-model-risk/",
+    "date": "Aug 11, 2025",
+    "author": "Roni Yaari",
+    "categories": [
+      "Cloud Security",
+      "AI Security",
+      "AI Security Posture Management"
+    ],
+    "summary": "Reduce risks and costs from inactive AI models. Cortex Cloud's non-intrusive solution provides visibility and helps you clean up unused artifacts.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2023/12/iStock-1080277596-png_800x600.png"
+  },
+  {
+    "id": "342947",
+    "title": "Secure App Traffic with Nutanix Flow & Palo Alto Networks VM-Series",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/secure-app-traffic-with-nutanix-flow-palo-alto-networks-vm-series/",
+    "date": "Aug 07, 2025",
+    "author": "Jasmine Punia",
+    "categories": [
+      "Next-Generation Firewalls",
+      "Partners"
+    ],
+    "summary": "Palo Alto Networks VM-Series and Nutanix Flow secure datacenter application flows to reduce risk & meet compliance goals.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/AdobeStock_624078692_800x600.png"
+  },
+  {
+    "id": "342900",
+    "title": "A Leader in IDC MarketScape for Enterprise Hybrid Firewall Solutions",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/a-leader-in-idc-marketscape-for-enterprise-hybrid-firewall-solutions/",
+    "date": "Aug 06, 2025",
+    "author": "Rich Campagna",
+    "categories": [
+      "Strata Network Security Platform",
+      "Next-Generation Firewalls",
+      "Announcement"
+    ],
+    "summary": "Palo Alto Networks recognized for offering a unified, AI-powered Zero Trust platform for modern network security.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/AdobeStock_605937923_800x600.png"
+  },
+  {
+    "id": "342868",
+    "title": "Portkey Fortifies Its AI Gateway with the Prisma AIRS Platform",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/portkey-fortifies-ai-gateway-with-prisma-airs-platform/",
+    "date": "Aug 06, 2025",
+    "author": "Jason Roberts",
+    "categories": [
+      "AI Security",
+      "AI Application Security",
+      "Announcement"
+    ],
+    "summary": "AI security from Prisma AIRS and Portkey protects your AI apps from threats like prompt injection and data leakage with a simple, one-time setup.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/NetSec-Adhoc-Updated-Blog-Image-Resize-1007651732.png"
+  },
+  {
+    "id": "342839",
+    "title": "Cortex XDR Is the Only Endpoint Security Market Leader Certified in Both AV...",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/cortex-xdr-is-the-only-endpoint-security-market-leader-certified-in-both-avc-edr-detection-and-anti-tampering-tests/",
+    "date": "Aug 06, 2025",
+    "author": "Emran Mazumder",
+    "categories": [
+      "News and Events"
+    ],
+    "summary": "Cortex XDR is the only endpoint security market leader certified in both AV-Comparative EDR Detection and Anti-Tampering tests, proving superior threat detection.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/NetSec-Adhoc-Updated-Blog-Image-Resize-1265022338.png"
+  },
+  {
+    "id": "342731",
+    "title": "How Georgia Department of Transportation Is Building Cyber Resilience",
+    "link": "https://www.paloaltonetworks.com/blog/2025/08/how-georgia-department-of-transportation-is-building-cyber-resilience/",
+    "date": "Aug 05, 2025",
+    "author": "Anand Oswal",
+    "categories": [
+      "Next-Generation Firewalls",
+      "Announcement"
+    ],
+    "summary": "GDOT boosts network security and resilience with Palo Alto Networks Next-Gen Firewalls. This investment is for public safety and GA transport's future...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-1129377239-edit-scaled.jpg"
+  },
+  {
+    "id": "342702",
+    "title": "SE Labs Awards Palo Alto Networks AAA Rating and 100% Prevention Against Ra...",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/se-labs-awards-palo-alto-networks-aaa-rating-and-100-prevention-against-ransomware/",
+    "date": "Aug 05, 2025",
+    "author": "Emran Mazumder",
+    "categories": [
+      "Product Features",
+      "Use-Cases",
+      "AI and Cybersecurity",
+      "Must-Read Articles",
+      "News and Events"
+    ],
+    "summary": "SE Labs awards Palo Alto Networks Cortex XDR a perfect 100% accuracy rating and AAA grade for ransomware protection with zero false positives.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/08/Keyboard-Close-up-LI.jpg"
+  },
+  {
+    "id": "342388",
+    "title": "Introducing Cortex Cloud ASPM",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/introducing-aspm-cortex-cloud/",
+    "date": "Aug 05, 2025",
+    "author": "Cameron Hyde",
+    "categories": [],
+    "summary": "Cortex Cloud ASPM redefines application security with context-aware prevention, unified policy and runtime insight across the full software lifecycle.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-635978184-edit-scaled.jpg"
+  },
+  {
+    "id": "342761",
+    "title": "Prisma AIRS on NVIDIA BlueField Secures the Industrial Edge",
+    "link": "https://www.paloaltonetworks.com/blog/network-security/prisma-airs-on-nvidia-bluefield-secures-the-industrial-edge/",
+    "date": "Aug 04, 2025",
+    "author": "Steve Yurkunas",
+    "categories": [
+      "Zero Trust Security",
+      "Industrial OT Security",
+      "AI Security"
+    ],
+    "summary": "Palo Alto Networks is teaming with NVIDIA & Siemens to accelerate zero-trust protection directly to every edge node & minimize risk.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/iStock-1310818458-800x600-1.png"
+  },
+  {
+    "id": "342823",
+    "title": "Resilience by Design: Security in the Age of Offensive AI",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/resilence-by-design/",
+    "date": "Aug 01, 2025",
+    "author": "Ory Segal",
+    "categories": [
+      "Cloud Runtime Security",
+      "Cloud Security",
+      "AI Security"
+    ],
+    "summary": "Resilience by design is the new imperative in cybersecurity, enabling defenders to contain AI-powered attacks and blunt their impact in the first five minutes.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2021/10/Observed.jpg"
+  },
+  {
+    "id": "342673",
+    "title": "Social Engineering on the Rise — New Unit 42 Report",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/social-engineering-rise-new-unit-42-report/",
+    "date": "Jul 30, 2025",
+    "author": "Michael Sikorski",
+    "categories": [
+      "Reports",
+      "Unit 42",
+      "Points of View"
+    ],
+    "summary": "How cybercriminals and nation-state actors are leveraging sophisticated social engineering techniques to attack global organizations at scale.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-607477463-edit-2-scaled.jpg"
+  },
+  {
+    "id": "342485",
+    "title": "Prisma Access Browser Achieves FedRAMP Moderate Authorization",
+    "link": "https://www.paloaltonetworks.com/blog/sase/prisma-access-browser-achieves-fedramp-moderate-authorization/",
+    "date": "Jul 29, 2025",
+    "author": "Ohad Bobrov",
+    "categories": [
+      "Government",
+      "News & Events",
+      "Products and Services",
+      "Public Sector"
+    ],
+    "summary": "Prisma Access Browser provides organizations in the U.S. federal government superior browser-based security and controls for any endpoint.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-200493397-001-800x600-1.png"
+  },
+  {
+    "id": "342588",
+    "title": "Think You Have Visibility? Think Again.",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/think-you-have-visibility-think-again/",
+    "date": "Jul 29, 2025",
+    "author": "Greg Smith",
+    "categories": [
+      "Product Features",
+      "Must-Read Articles"
+    ],
+    "summary": "Discover how Cortex XDR & XSIAM's Data Stitching and Smart Grouping unify security data, streamline SecOps, and accelerate threat investigations.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/Man-working-8.jpg"
+  },
+  {
+    "id": "342628",
+    "title": "A Secure Vision for Our AI-Driven Future",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/secure-vision-ai-driven-future/",
+    "date": "Jul 29, 2025",
+    "author": "Daniel Kroese",
+    "categories": [
+      "Announcement",
+      "Public Sector",
+      "Points of View",
+      "AI Governance",
+      "Government",
+      "AI Security"
+    ],
+    "summary": "The AI Action Plan validates the enormous potential of AI – it must be developed and deployed securely, laying out tactical steps for a secure AI future.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/AdobeStock_288304009-edit-Op3-4-scaled.jpg"
+  },
+  {
+    "id": "342559",
+    "title": "Muddled Libra: From Social Engineering to Enterprise-Scale Disruption",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/muddled-libra-social-engineering-enterprise-scale-disruption/",
+    "date": "Jul 26, 2025",
+    "author": "Eva Mehlert",
+    "categories": [
+      "Unit 42",
+      "Research",
+      "Threat Prevention"
+    ],
+    "summary": "Unit 42's latest research reveals how Muddled Libra (AKA Scattered Spider) has transformed into teams that pose risks to organizations worldwide.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/AdobeStock_640765504-2-scaled.jpeg"
+  },
+  {
+    "id": "342526",
+    "title": "Security by Design — UX and AI in Modern Cybersecurity",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/security-by-design-ux-ai-modern-cybersecurity/",
+    "date": "Jul 24, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "AI Security",
+      "Interview"
+    ],
+    "summary": "Nelson Lee reveals how thoughtful design and emerging AI technologies are reshaping cybersecurity operations from the ground up.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/cortex_beyond-the-code_ep-3_blog-image_400x300-1.jpg"
+  },
+  {
+    "id": "342432",
+    "title": "What’s New in Cortex Cloud",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/attack-surface-dspm-fim/",
+    "date": "Jul 24, 2025",
+    "author": "Orion Cassetto",
+    "categories": [
+      "CNAPP",
+      "Cloud Security",
+      "Announcement",
+      "Cloud ASM"
+    ],
+    "summary": "Cloud attack surface management, file integrity monitoring, and Microsoft 365 DSPM lead Cortex Cloud’s innovations to eliminate blind spots and secure data.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2024/01/GettyImages-1036525382-edit.jpg"
+  },
+  {
+    "id": "342104",
+    "title": "What’s New for Cortex (July ‘25)",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/whats-new-for-cortex-july-25/",
+    "date": "Jul 24, 2025",
+    "author": "Scott Simkin",
+    "categories": [
+      "AI and Cybersecurity",
+      "Announcement",
+      "Product Features"
+    ],
+    "summary": "The latest release of Cortex harnesses AI to deliver more proactive security, expand visibility, and streamline workflows.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-912158954-edit-scaled.jpg"
+  },
+  {
+    "id": "342359",
+    "title": "Redefining DNS Protection",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/redefining-dns-protection/",
+    "date": "Jul 23, 2025",
+    "author": "Xu Zou",
+    "categories": [
+      "Data Security",
+      "Precision AI",
+      "Announcement",
+      "Products and Services"
+    ],
+    "summary": "ADNS leverages Precision AI®, our proprietary AI system combining deep learning, machine learning and generative AI to deliver DNS-layer protection.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/word-image-342359-1.png"
+  },
+  {
+    "id": "341968",
+    "title": "How Apps and Your Phone Can Expose Your Life Without Permission",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/apps-and-your-phone-expose-your-life/",
+    "date": "Jul 22, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "Use-Cases",
+      "Points of View",
+      "Must-Read Articles",
+      "Interview"
+    ],
+    "summary": "Security challenges encompass the entire ecosystem of apps, services and IoT devices that modern consumers use without understanding the data exposure...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/cortex_beyond-the-code_ep-5_blog-image_400x300-1.jpg"
+  },
+  {
+    "id": "342198",
+    "title": "See What Attackers Can Reach in Your Cloud",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/external-probe-validation/",
+    "date": "Jul 21, 2025",
+    "author": "Mohit Bhasin",
+    "categories": [
+      "Cloud Security",
+      "Attack Surface Management"
+    ],
+    "summary": "Cloud-based data breaches expose high-risk assets to the internet. Learn how to validate, prioritize and remediate external exposure with External Probe Validation.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2024/08/I-See-5.jpg"
+  },
+  {
+    "id": "342033",
+    "title": "Disrupting Legacy Vulnerability Management",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/disrupting-legacy-vulnerability-management/",
+    "date": "Jul 21, 2025",
+    "author": "Madhuresh Anur",
+    "categories": [
+      "Use-Cases",
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Introducing the general availability of Cortex Exposure Management, a groundbreaking solution that will redefine traditional vulnerability management.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/Pen-Pointing-5.jpg"
+  },
+  {
+    "id": "341883",
+    "title": "Reimagine Secure WAN for Harsh Environments with Prisma SD-WAN",
+    "link": "https://www.paloaltonetworks.com/blog/sase/reimagine-secure-wan-for-harsh-environments-with-prisma-sd-wan/",
+    "date": "Jul 21, 2025",
+    "author": "Kritika Singhal",
+    "categories": [
+      "Products and Services",
+      "SD-WAN"
+    ],
+    "summary": "New Prisma SD-WAN ruggedized appliances deliver consistent, secure & high-performance connectivity in even the harshest conditions.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/iStock-874661896_800x600.png"
+  },
+  {
+    "id": "341800",
+    "title": "Cortex Advanced Email Security – Built for Today’s AI Threats",
+    "link": "https://www.paloaltonetworks.com/blog/security-operations/cortex-advanced-email-security-built-for-todays-ai-threats/",
+    "date": "Jul 20, 2025",
+    "author": "Yitzy Tannenbaum",
+    "categories": [
+      "Use-Cases",
+      "Product Features",
+      "Must-Read Articles",
+      "Uncategorized"
+    ],
+    "summary": "Cortex Advanced Email Security uses AI to stop sophisticated phishing, BEC, and GenAI-powered attacks that bypass traditional email security solutions...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-524759829-edit-3-scaled.jpg"
+  },
+  {
+    "id": "341427",
+    "title": "A Leader in the 2025 Gartner Magic Quadrant for EPP — 3 Years Running",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/named-a-leader-gartner-magic-quadrant/",
+    "date": "Jul 17, 2025",
+    "author": "Gonen Fink",
+    "categories": [
+      "Reports",
+      "Product Features",
+      "Announcement",
+      "Products and Services",
+      "Must-Read Articles",
+      "News and Events"
+    ],
+    "summary": "Redefining endpoint security with Cortex XDR a Leader in the 2025 Gartner® Magic Quadrant™ for Endpoint Protection Platf...",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/Cityscape.jpg"
+  },
+  {
+    "id": "341923",
+    "title": "AI's Hidden Security Debt",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/ai-security-debt/",
+    "date": "Jul 16, 2025",
+    "author": "Ory Segal",
+    "categories": [
+      "Application Security",
+      "ASPM",
+      "AI Security"
+    ],
+    "summary": "AI-powered coding assistants introduce security risks by generating flawed code, amplifying vulnerabilities, and undermining developer judgment at scale.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/06/AdobeStock_321371261-edit-Op2-5-scaled.jpg"
+  },
+  {
+    "id": "341778",
+    "title": "Unit 42 MDR Recognized as a Leader in MDR, Again",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/unit-42-mdr-recognized-leader/",
+    "date": "Jul 16, 2025",
+    "author": "Sharon Maydar",
+    "categories": [
+      "Unit 42",
+      "Announcement"
+    ],
+    "summary": "Palo Alto Networks Unit 42 MDR Recognized as a Leader in the Frost Radar™: Global Managed Detection and Response (MDR), 2025.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-77745605-edit-scaled.jpg"
+  },
+  {
+    "id": "341412",
+    "title": "The Only Vendor Named a SASE Leader for the Third Time",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/only-vendor-named-sase-leader-third-time/",
+    "date": "Jul 15, 2025",
+    "author": "Anand Oswal",
+    "categories": [
+      "Reports",
+      "News & Events",
+      "Announcement",
+      "Product Features"
+    ],
+    "summary": "Palo Alto Networks is the only vendor to be named a Leader for the third time in the 2025 Gartner® Magic Quadrant™ for SASE platforms.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/AdobeStock_459952088-edit-7-scaled.jpg"
+  },
+  {
+    "id": "341569",
+    "title": "Overcoming Cloud Security Consolidation Challenges",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/cloud-security-consolidation-challenges/",
+    "date": "Jul 11, 2025",
+    "author": "Ory Segal",
+    "categories": [
+      "Code to Cloud",
+      "CNAPP",
+      "Cloud Security"
+    ],
+    "summary": "Cybersecurity: Consolidate 16+ cloud security tools to cut costs, reduce alert fatigue, eliminate visibility gaps, and strengthen your security posture.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-1341696795-edit.jpg"
+  },
+  {
+    "id": "341531",
+    "title": "Setting the Standard for Zero Trust Platforms",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/setting-standard-zero-trust-platforms/",
+    "date": "Jul 11, 2025",
+    "author": "Rich Campagna",
+    "categories": [
+      "Reports",
+      "Zero Trust Security",
+      "Announcement"
+    ],
+    "summary": "Palo Alto Networks is a Leader in The Forrester Wave™: Zero Trust Platforms, Q3 2025 with the highest score in the Current Offering category.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-1341696795-edit.jpg"
+  },
+  {
+    "id": "341442",
+    "title": "Palo Alto Networks Commitment to Europe",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/building-trust-in-digital-age/",
+    "date": "Jul 09, 2025",
+    "author": "Helmut Reisinger",
+    "categories": [
+      "Government",
+      "Public Sector"
+    ],
+    "summary": "Regulatory frameworks in Europe call for solutions delivering strong cybersecurity, operational resilience and support organization's control over their data.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/GettyImages-875540522-edit-1-scaled.jpg"
+  },
+  {
+    "id": "341396",
+    "title": "Modernizing Cybersecurity for State and Local Government",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/modernizing-cybersecurity-state-local-government/",
+    "date": "Jul 08, 2025",
+    "author": "Darren Estridge",
+    "categories": [
+      "Government",
+      "Public Sector"
+    ],
+    "summary": "State IT must shift to integrated, efficient and smarter cybersecurity investments, leveraging public/private partnerships for innovation.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/iStock-680315318-edit-scaled.jpg"
+  },
+  {
+    "id": "341378",
+    "title": "Why Diverse Cloud Environments Require Flexible Security",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/why-diverse-cloud-environments-require-flexible-security/",
+    "date": "Jul 03, 2025",
+    "author": "Elad Koren",
+    "categories": [
+      "Product Features",
+      "Cloud Security",
+      "Products and Services"
+    ],
+    "summary": "Can multicloud environments rely on one CSP to secure all their cloud environments?",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/iStock-1215482013-edit-scaled.jpg"
+  },
+  {
+    "id": "341350",
+    "title": "Navigating Heightened Cyber Risks from Iranian Threats",
+    "link": "https://www.paloaltonetworks.com/blog/2025/07/navigating-heightened-cyber-risks-iranian-threats/",
+    "date": "Jul 02, 2025",
+    "author": "Unit 42",
+    "categories": [
+      "Unit 42",
+      "Threat Brief",
+      "Announcement"
+    ],
+    "summary": "Recent geopolitical tensions have elevated the global cybersecurity risk landscape and the potential for increased cyber operations demands attention.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/07/AdobeStock_612533837-1-scaled.jpeg"
+  },
+  {
+    "id": "341270",
+    "title": "Implementing AI Security with Cortex Cloud AI-SPM",
+    "link": "https://www.paloaltonetworks.com/blog/cloud-security/implementing-ai-security-with-cortex-cloud-ai-spm/",
+    "date": "Jul 02, 2025",
+    "author": "Ory Segal",
+    "categories": [
+      "AI Security",
+      "AI Security Posture Management"
+    ],
+    "summary": "AI security posture management gives CISOs full visibility, safeguards AI data, and blocks prompt injection or model poisoning to speed secure innovation.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/06/iStock-1361008768-PAN-edit-sm-scaled.jpg"
+  },
+  {
+    "id": "341207",
+    "title": "Global Reach — The New Scale of Chinese Cyberthreats",
+    "link": "https://www.paloaltonetworks.com/blog/2025/06/new-scale-chinese-cyberthreats/",
+    "date": "Jun 26, 2025",
+    "author": "Dena De Angelo",
+    "categories": [
+      "News and Events",
+      "Points of View",
+      "AI Security",
+      "Must-Read Articles"
+    ],
+    "summary": "David Moulton and Wendi Whitmore of Palo Alto Networks, put today's threat landscape in stark historical perspective as they discuss Chinese cyberthreats.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/06/cortex_beyond-the-code_ep-2_blog-image_400x300-3.jpg"
+  },
+  {
+    "id": "341180",
+    "title": "Dedicated Data Plane Improves SASE Resilience",
+    "link": "https://www.paloaltonetworks.com/blog/sase/dedicated-data-plane-improves-sase-resilience/",
+    "date": "Jun 26, 2025",
+    "author": "Cristian Raducanu",
+    "categories": [
+      "Product Features",
+      "Products and Services"
+    ],
+    "summary": "Prisma SASE provides a secure, isolated and scalable way to navigate the complexities of digital transformation and the evolving nature of cyberthreats.",
+    "image": "https://www.paloaltonetworks.com/blog/wp-content/uploads/2025/06/AdobeStock_616465141.png"
+  }
+]
